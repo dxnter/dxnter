@@ -21,12 +21,12 @@
         <div align="left">
 
 <!--START_LASTFM_ARTISTS:{"period": "3month", "rows": 6}-->
-- `111 ▶️` ∙ **[Kim Petras](https://www.last.fm/music/Kim+Petras)**<br/>
-- `23 ▶️` ∙ **[Henry Mancini](https://www.last.fm/music/Henry+Mancini)**<br/>
-- `20 ▶️` ∙ **[Jane Remover](https://www.last.fm/music/Jane+Remover)**<br/>
-- `16 ▶️` ∙ **[Oklou](https://www.last.fm/music/Oklou)**<br/>
-- `9 ▶️` ∙ **[Burial](https://www.last.fm/music/Burial)**<br/>
-- `8 ▶️` ∙ **[Charli xcx](https://www.last.fm/music/Charli+xcx)**<br/>
+> `112 ▶️` ∙ **[Kim Petras](https://www.last.fm/music/Kim+Petras)**<br/>
+> `23 ▶️` ∙ **[Henry Mancini](https://www.last.fm/music/Henry+Mancini)**<br/>
+> `17 ▶️` ∙ **[Jane Remover](https://www.last.fm/music/Jane+Remover)**<br/>
+> `16 ▶️` ∙ **[Oklou](https://www.last.fm/music/Oklou)**<br/>
+> `9 ▶️` ∙ **[Burial](https://www.last.fm/music/Burial)**<br/>
+> `8 ▶️` ∙ **[Charli xcx](https://www.last.fm/music/Charli+xcx)**<br/>
 <!--END_LASTFM_ARTISTS-->
 
 </div>
